@@ -1,0 +1,4 @@
+asset_id,cycle,event_time,rul,work_order_id,maintenance_type,component,status
+TBN-001,50,2020-03-21,142,WO-000001,preventive,bearing,CLOSED
+TBN-001,100,2020-05-10,92,WO-000002,preventive,bearing,CLOSED
+TBN-001,150,2020-06-29,42,WO-000003,preventive,bearing,CLOSED
